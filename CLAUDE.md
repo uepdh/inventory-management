@@ -7,14 +7,12 @@ Factory Inventory Management System Demo with GitHub integration - Full-stack ap
 ## Critical Tool Usage Rules
 
 ### Subagents
-Use the Task tool with these specialized subagents for appropriate tasks:
+Use the Task tool with these subagents for appropriate tasks:
 
-- **vue-expert**: Use for Vue 3 frontend features, UI components, styling, and client-side functionality
-  - Examples: Creating components, fixing reactivity issues, performance optimization, complex state management
-  - **MANDATORY RULE: ANY time you need to create or significantly modify a .vue file, you MUST delegate to vue-expert**
-- **code-reviewer**: Use after writing significant code to review quality and best practices
 - **Explore**: Use for understanding codebase structure, searching for patterns, or answering questions about how components work
 - **general-purpose**: Use for complex multi-step tasks or when other agents don't fit
+
+The **vue-expert** and **code-reviewer** subagents are no longer shipped in this repo; they live in the maintainer's user-level `~/.claude/agents`. If your Claude Code has them, delegate creating or significantly modifying a .vue file to vue-expert, and use code-reviewer after writing significant code. Without them, follow the conventions in `client/CLAUDE.md`.
 
 ### Skills
 - **backend-api-test** skill: Use when writing or modifying tests in `tests/backend` directory with pytest and FastAPI TestClient
